@@ -1,0 +1,14 @@
+{
+  "plants": [
+    {"id": 1, "name": "Фикус", "heightCm": 120, "flowering": false,
+     "care": {"water": "раз в неделю", "light": "рассеянный"},
+     "colors": ["зелёный"]},
+    {"id": 2, "name": "Кактус", "heightCm": 15, "flowering": true,
+     "care": {"water": "раз в месяц", "light": "яркий"},
+     "colors": ["зелёный", "розовый"]},
+    {"id": 3, "name": "Орхидея", "heightCm": 60, "flowering": true,
+     "care": {"water": "два раза в неделю", "light": "рассеянный"},
+     "colors": ["белый", "фиолетовый", "жёлтый"]}
+  ],
+  "total": 3
+}
